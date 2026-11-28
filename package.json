@@ -1,0 +1,9 @@
+{
+  "name": "prumo-demo-loja",
+  "private": true,
+  "type": "module",
+  "description": "Loja fictícia para a demonstração do Prumo.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
